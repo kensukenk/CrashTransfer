@@ -1,0 +1,353 @@
+[
+  {
+    "file": "videos/TC084_cutin_seed14_GT_WM_Reference.mp4",
+    "poster": "posters/TC084_cutin_seed14_GT_WM_Reference.jpg",
+    "group": "conditioning",
+    "category": "Reference conditioning",
+    "title": "Cut-in",
+    "caption": "TC084 \u00b7 seed 14 \u00b7 cut-in reference.",
+    "original": "changing_reference_conditioning/TC084_cutin_seed14_GT_WM_Reference.mp4"
+  },
+  {
+    "file": "videos/TC084_ego_lane_change_seed14_GT_WM_Reference.mp4",
+    "poster": "posters/TC084_ego_lane_change_seed14_GT_WM_Reference.jpg",
+    "group": "conditioning",
+    "category": "Reference conditioning",
+    "title": "Ego lane change",
+    "caption": "TC084 \u00b7 seed 14 \u00b7 ego lane change reference.",
+    "original": "changing_reference_conditioning/TC084_ego_lane_change_seed14_GT_WM_Reference.mp4"
+  },
+  {
+    "file": "videos/TC084_rearend_seed14_GT_WM_Reference.mp4",
+    "poster": "posters/TC084_rearend_seed14_GT_WM_Reference.jpg",
+    "group": "conditioning",
+    "category": "Reference conditioning",
+    "title": "Rear-end",
+    "caption": "TC084 \u00b7 seed 14 \u00b7 rear-end reference.",
+    "original": "changing_reference_conditioning/TC084_rearend_seed14_GT_WM_Reference.mp4"
+  },
+  {
+    "file": "videos/CI005_cutin_seed20_GT_WM_Reference.mp4",
+    "poster": "posters/CI005_cutin_seed20_GT_WM_Reference.jpg",
+    "group": "qualitative",
+    "category": "Cut-in",
+    "title": "CI005 \u00b7 Cut-in",
+    "caption": "Ground truth, world-model generation, and reference comparison.",
+    "original": "qualitative_results/Cut-in/CI005_cutin_seed20_GT_WM_Reference.mp4"
+  },
+  {
+    "file": "videos/CI011_cutin_seed08_GT_WM_Reference.mp4",
+    "poster": "posters/CI011_cutin_seed08_GT_WM_Reference.jpg",
+    "group": "qualitative",
+    "category": "Cut-in",
+    "title": "CI011 \u00b7 Cut-in",
+    "caption": "Ground truth, world-model generation, and reference comparison.",
+    "original": "qualitative_results/Cut-in/CI011_cutin_seed08_GT_WM_Reference.mp4"
+  },
+  {
+    "file": "videos/CI029_cutin_seed05_GT_WM_Reference.mp4",
+    "poster": "posters/CI029_cutin_seed05_GT_WM_Reference.jpg",
+    "group": "qualitative",
+    "category": "Cut-in",
+    "title": "CI029 \u00b7 Cut-in",
+    "caption": "Ground truth, world-model generation, and reference comparison.",
+    "original": "qualitative_results/Cut-in/CI029_cutin_seed05_GT_WM_Reference.mp4"
+  },
+  {
+    "file": "videos/CI044_cutin_seed23_GT_WM_Reference.mp4",
+    "poster": "posters/CI044_cutin_seed23_GT_WM_Reference.jpg",
+    "group": "qualitative",
+    "category": "Cut-in",
+    "title": "CI044 \u00b7 Cut-in",
+    "caption": "Ground truth, world-model generation, and reference comparison.",
+    "original": "qualitative_results/Cut-in/CI044_cutin_seed23_GT_WM_Reference.mp4"
+  },
+  {
+    "file": "videos/CI045_cutin_seed06_GT_WM_Reference.mp4",
+    "poster": "posters/CI045_cutin_seed06_GT_WM_Reference.jpg",
+    "group": "qualitative",
+    "category": "Cut-in",
+    "title": "CI045 \u00b7 Cut-in",
+    "caption": "Ground truth, world-model generation, and reference comparison.",
+    "original": "qualitative_results/Cut-in/CI045_cutin_seed06_GT_WM_Reference.mp4"
+  },
+  {
+    "file": "videos/LC001_ego_lane_change_seed09_GT_WM_Reference.mp4",
+    "poster": "posters/LC001_ego_lane_change_seed09_GT_WM_Reference.jpg",
+    "group": "qualitative",
+    "category": "Ego lane change",
+    "title": "LC001 \u00b7 Ego lane change",
+    "caption": "Ground truth, world-model generation, and reference comparison.",
+    "original": "qualitative_results/Ego lane change/LC001_ego_lane_change_seed09_GT_WM_Reference.mp4"
+  },
+  {
+    "file": "videos/LC008_ego_lane_change_seed06_GT_WM_Reference.mp4",
+    "poster": "posters/LC008_ego_lane_change_seed06_GT_WM_Reference.jpg",
+    "group": "qualitative",
+    "category": "Ego lane change",
+    "title": "LC008 \u00b7 Ego lane change",
+    "caption": "Ground truth, world-model generation, and reference comparison.",
+    "original": "qualitative_results/Ego lane change/LC008_ego_lane_change_seed06_GT_WM_Reference.mp4"
+  },
+  {
+    "file": "videos/LC010_ego_lane_change_seed08_GT_WM_Reference.mp4",
+    "poster": "posters/LC010_ego_lane_change_seed08_GT_WM_Reference.jpg",
+    "group": "qualitative",
+    "category": "Ego lane change",
+    "title": "LC010 \u00b7 Ego lane change",
+    "caption": "Ground truth, world-model generation, and reference comparison.",
+    "original": "qualitative_results/Ego lane change/LC010_ego_lane_change_seed08_GT_WM_Reference.mp4"
+  },
+  {
+    "file": "videos/LC011_ego_lane_change_seed21_GT_WM_Reference.mp4",
+    "poster": "posters/LC011_ego_lane_change_seed21_GT_WM_Reference.jpg",
+    "group": "qualitative",
+    "category": "Ego lane change",
+    "title": "LC011 \u00b7 Ego lane change",
+    "caption": "Ground truth, world-model generation, and reference comparison.",
+    "original": "qualitative_results/Ego lane change/LC011_ego_lane_change_seed21_GT_WM_Reference.mp4"
+  },
+  {
+    "file": "videos/LC014_ego_lane_change_seed09_GT_WM_Reference.mp4",
+    "poster": "posters/LC014_ego_lane_change_seed09_GT_WM_Reference.jpg",
+    "group": "qualitative",
+    "category": "Ego lane change",
+    "title": "LC014 \u00b7 Ego lane change",
+    "caption": "Ground truth, world-model generation, and reference comparison.",
+    "original": "qualitative_results/Ego lane change/LC014_ego_lane_change_seed09_GT_WM_Reference.mp4"
+  },
+  {
+    "file": "videos/OT001_oncoming_seed11_GT_WM_Reference.mp4",
+    "poster": "posters/OT001_oncoming_seed11_GT_WM_Reference.jpg",
+    "group": "qualitative",
+    "category": "Oncoming turn",
+    "title": "OT001 \u00b7 Oncoming turn",
+    "caption": "Ground truth, world-model generation, and reference comparison.",
+    "original": "qualitative_results/Oncoming turn/OT001_oncoming_seed11_GT_WM_Reference.mp4"
+  },
+  {
+    "file": "videos/OT010_oncoming_seed06_GT_WM_Reference.mp4",
+    "poster": "posters/OT010_oncoming_seed06_GT_WM_Reference.jpg",
+    "group": "qualitative",
+    "category": "Oncoming turn",
+    "title": "OT010 \u00b7 Oncoming turn",
+    "caption": "Ground truth, world-model generation, and reference comparison.",
+    "original": "qualitative_results/Oncoming turn/OT010_oncoming_seed06_GT_WM_Reference.mp4"
+  },
+  {
+    "file": "videos/OT011_oncoming_seed00_GT_WM_Reference.mp4",
+    "poster": "posters/OT011_oncoming_seed00_GT_WM_Reference.jpg",
+    "group": "qualitative",
+    "category": "Oncoming turn",
+    "title": "OT011 \u00b7 Oncoming turn",
+    "caption": "Ground truth, world-model generation, and reference comparison.",
+    "original": "qualitative_results/Oncoming turn/OT011_oncoming_seed00_GT_WM_Reference.mp4"
+  },
+  {
+    "file": "videos/OT012_oncoming_seed05_GT_WM_Reference.mp4",
+    "poster": "posters/OT012_oncoming_seed05_GT_WM_Reference.jpg",
+    "group": "qualitative",
+    "category": "Oncoming turn",
+    "title": "OT012 \u00b7 Oncoming turn",
+    "caption": "Ground truth, world-model generation, and reference comparison.",
+    "original": "qualitative_results/Oncoming turn/OT012_oncoming_seed05_GT_WM_Reference.mp4"
+  },
+  {
+    "file": "videos/OT021_oncoming_seed20_GT_WM_Reference.mp4",
+    "poster": "posters/OT021_oncoming_seed20_GT_WM_Reference.jpg",
+    "group": "qualitative",
+    "category": "Oncoming turn",
+    "title": "OT021 \u00b7 Oncoming turn",
+    "caption": "Ground truth, world-model generation, and reference comparison.",
+    "original": "qualitative_results/Oncoming turn/OT021_oncoming_seed20_GT_WM_Reference.mp4"
+  },
+  {
+    "file": "videos/RE001_rearend_seed09_GT_WM_Reference.mp4",
+    "poster": "posters/RE001_rearend_seed09_GT_WM_Reference.jpg",
+    "group": "qualitative",
+    "category": "Rear-end",
+    "title": "RE001 \u00b7 Rear-end",
+    "caption": "Ground truth, world-model generation, and reference comparison.",
+    "original": "qualitative_results/Rear-end/RE001_rearend_seed09_GT_WM_Reference.mp4"
+  },
+  {
+    "file": "videos/RE004_rearend_seed08_GT_WM_Reference.mp4",
+    "poster": "posters/RE004_rearend_seed08_GT_WM_Reference.jpg",
+    "group": "qualitative",
+    "category": "Rear-end",
+    "title": "RE004 \u00b7 Rear-end",
+    "caption": "Ground truth, world-model generation, and reference comparison.",
+    "original": "qualitative_results/Rear-end/RE004_rearend_seed08_GT_WM_Reference.mp4"
+  },
+  {
+    "file": "videos/RE005_rearend_seed02_GT_WM_Reference.mp4",
+    "poster": "posters/RE005_rearend_seed02_GT_WM_Reference.jpg",
+    "group": "qualitative",
+    "category": "Rear-end",
+    "title": "RE005 \u00b7 Rear-end",
+    "caption": "Ground truth, world-model generation, and reference comparison.",
+    "original": "qualitative_results/Rear-end/RE005_rearend_seed02_GT_WM_Reference.mp4"
+  },
+  {
+    "file": "videos/RE006_rearend_seed01_GT_WM_Reference.mp4",
+    "poster": "posters/RE006_rearend_seed01_GT_WM_Reference.jpg",
+    "group": "qualitative",
+    "category": "Rear-end",
+    "title": "RE006 \u00b7 Rear-end",
+    "caption": "Ground truth, world-model generation, and reference comparison.",
+    "original": "qualitative_results/Rear-end/RE006_rearend_seed01_GT_WM_Reference.mp4"
+  },
+  {
+    "file": "videos/RE007_rearend_seed08_GT_WM_Reference.mp4",
+    "poster": "posters/RE007_rearend_seed08_GT_WM_Reference.jpg",
+    "group": "qualitative",
+    "category": "Rear-end",
+    "title": "RE007 \u00b7 Rear-end",
+    "caption": "Ground truth, world-model generation, and reference comparison.",
+    "original": "qualitative_results/Rear-end/RE007_rearend_seed08_GT_WM_Reference.mp4"
+  },
+  {
+    "file": "videos/TB014_tbone_seed06_GT_WM_Reference.mp4",
+    "poster": "posters/TB014_tbone_seed06_GT_WM_Reference.jpg",
+    "group": "qualitative",
+    "category": "T-bone",
+    "title": "TB014 \u00b7 T-bone",
+    "caption": "Ground truth, world-model generation, and reference comparison.",
+    "original": "qualitative_results/T-bone/TB014_tbone_seed06_GT_WM_Reference.mp4"
+  },
+  {
+    "file": "videos/TB015_tbone_seed08_GT_WM_Reference.mp4",
+    "poster": "posters/TB015_tbone_seed08_GT_WM_Reference.jpg",
+    "group": "qualitative",
+    "category": "T-bone",
+    "title": "TB015 \u00b7 T-bone",
+    "caption": "Ground truth, world-model generation, and reference comparison.",
+    "original": "qualitative_results/T-bone/TB015_tbone_seed08_GT_WM_Reference.mp4"
+  },
+  {
+    "file": "videos/TB021_tbone_seed23_GT_WM_Reference.mp4",
+    "poster": "posters/TB021_tbone_seed23_GT_WM_Reference.jpg",
+    "group": "qualitative",
+    "category": "T-bone",
+    "title": "TB021 \u00b7 T-bone",
+    "caption": "Ground truth, world-model generation, and reference comparison.",
+    "original": "qualitative_results/T-bone/TB021_tbone_seed23_GT_WM_Reference.mp4"
+  },
+  {
+    "file": "videos/TB034_tbone_seed18_GT_WM_Reference.mp4",
+    "poster": "posters/TB034_tbone_seed18_GT_WM_Reference.jpg",
+    "group": "qualitative",
+    "category": "T-bone",
+    "title": "TB034 \u00b7 T-bone",
+    "caption": "Ground truth, world-model generation, and reference comparison.",
+    "original": "qualitative_results/T-bone/TB034_tbone_seed18_GT_WM_Reference.mp4"
+  },
+  {
+    "file": "videos/TB036_tbone_seed06_GT_WM_Reference.mp4",
+    "poster": "posters/TB036_tbone_seed06_GT_WM_Reference.jpg",
+    "group": "qualitative",
+    "category": "T-bone",
+    "title": "TB036 \u00b7 T-bone",
+    "caption": "Ground truth, world-model generation, and reference comparison.",
+    "original": "qualitative_results/T-bone/TB036_tbone_seed06_GT_WM_Reference.mp4"
+  },
+  {
+    "file": "videos/TC002_turn_conflict_seed13_GT_WM_Reference.mp4",
+    "poster": "posters/TC002_turn_conflict_seed13_GT_WM_Reference.jpg",
+    "group": "qualitative",
+    "category": "Turn conflict",
+    "title": "TC002 \u00b7 Turn conflict",
+    "caption": "Ground truth, world-model generation, and reference comparison.",
+    "original": "qualitative_results/Turn conflict/TC002_turn_conflict_seed13_GT_WM_Reference.mp4"
+  },
+  {
+    "file": "videos/TC003_turn_conflict_seed09_GT_WM_Reference.mp4",
+    "poster": "posters/TC003_turn_conflict_seed09_GT_WM_Reference.jpg",
+    "group": "qualitative",
+    "category": "Turn conflict",
+    "title": "TC003 \u00b7 Turn conflict",
+    "caption": "Ground truth, world-model generation, and reference comparison.",
+    "original": "qualitative_results/Turn conflict/TC003_turn_conflict_seed09_GT_WM_Reference.mp4"
+  },
+  {
+    "file": "videos/TC007_turn_conflict_seed09_GT_WM_Reference.mp4",
+    "poster": "posters/TC007_turn_conflict_seed09_GT_WM_Reference.jpg",
+    "group": "qualitative",
+    "category": "Turn conflict",
+    "title": "TC007 \u00b7 Turn conflict",
+    "caption": "Ground truth, world-model generation, and reference comparison.",
+    "original": "qualitative_results/Turn conflict/TC007_turn_conflict_seed09_GT_WM_Reference.mp4"
+  },
+  {
+    "file": "videos/TC010_turn_conflict_seed08_GT_WM_Reference.mp4",
+    "poster": "posters/TC010_turn_conflict_seed08_GT_WM_Reference.jpg",
+    "group": "qualitative",
+    "category": "Turn conflict",
+    "title": "TC010 \u00b7 Turn conflict",
+    "caption": "Ground truth, world-model generation, and reference comparison.",
+    "original": "qualitative_results/Turn conflict/TC010_turn_conflict_seed08_GT_WM_Reference.mp4"
+  },
+  {
+    "file": "videos/TC026_turn_conflict_seed04_GT_WM_Reference.mp4",
+    "poster": "posters/TC026_turn_conflict_seed04_GT_WM_Reference.jpg",
+    "group": "qualitative",
+    "category": "Turn conflict",
+    "title": "TC026 \u00b7 Turn conflict",
+    "caption": "Ground truth, world-model generation, and reference comparison.",
+    "original": "qualitative_results/Turn conflict/TC026_turn_conflict_seed04_GT_WM_Reference.mp4"
+  },
+  {
+    "file": "videos/generated_unsafe_world_model.mp4",
+    "poster": "posters/generated_unsafe_world_model.jpg",
+    "group": "simulation",
+    "category": "Simulation",
+    "title": "Generated unsafe world-model video",
+    "caption": "Generated video used to extract non-ego agent behavior.",
+    "original": "simulations/generated_unsafe_world_model.mp4"
+  },
+  {
+    "file": "videos/nominal_fleet_recording.mp4",
+    "poster": "posters/nominal_fleet_recording.jpg",
+    "group": "simulation",
+    "category": "Simulation",
+    "title": "Nominal fleet recording",
+    "caption": "Original video collected by the fleet vehicle.",
+    "original": "simulations/nominal_fleet_recording.mp4"
+  },
+  {
+    "file": "videos/a2_edge_labeled.mp4",
+    "poster": "posters/a2_edge_labeled.jpg",
+    "group": "simulation",
+    "category": "Simulation",
+    "title": "A2 Edge rollout",
+    "caption": "Policy deployment inside an AlpaSim simulation.",
+    "original": "simulations/policy_rollouts/a2_edge_labeled.mp4"
+  },
+  {
+    "file": "videos/alpamayo1_5_labeled.mp4",
+    "poster": "posters/alpamayo1_5_labeled.jpg",
+    "group": "simulation",
+    "category": "Simulation",
+    "title": "Alpamayo 1.5 rollout",
+    "caption": "Policy deployment inside an AlpaSim simulation.",
+    "original": "simulations/policy_rollouts/alpamayo1_5_labeled.mp4"
+  },
+  {
+    "file": "videos/qwen_rl_labeled.mp4",
+    "poster": "posters/qwen_rl_labeled.jpg",
+    "group": "simulation",
+    "category": "Simulation",
+    "title": "Qwen RL rollout",
+    "caption": "Policy deployment inside an AlpaSim simulation.",
+    "original": "simulations/policy_rollouts/qwen_rl_labeled.mp4"
+  },
+  {
+    "file": "videos/three_policy_comparison.mp4",
+    "poster": "posters/three_policy_comparison.jpg",
+    "group": "simulation",
+    "category": "Simulation",
+    "title": "Three-policy comparison",
+    "caption": "Policy deployment inside an AlpaSim simulation.",
+    "original": "simulations/policy_rollouts/three_policy_comparison.mp4"
+  }
+]
