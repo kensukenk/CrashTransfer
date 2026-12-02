@@ -11,7 +11,9 @@ Intended website: https://kensukenk.github.io/CrashTransfer/
 - Six simulation clips, including a three-policy comparison.
 - Preview thumbnails and native, click-to-play video controls. Other clips pause when a new clip plays.
 
-The abstract, authors, affiliations, and BibTeX remain editable placeholders. Replace them in `index.html`. Paper links can be added when available.
+Project title, authors, affiliations, overview, and citation are populated from the supplied manuscript. `CrashTransfer.pdf` contains that manuscript.
+
+The main gallery uses one full-width comparison player, six scenario categories, and five thumbnails per category, with previous/next navigation and playback-speed controls. Reference conditioning and simulation videos appear below. Typography uses Palatino Linotype when installed, followed by Palatino and serif fallbacks.
 
 `videos.json` records the original supplemental paths. Source notes on best-of-N selection and simulation log replay are displayed beside the galleries. MP4s are copied without modification.
 
