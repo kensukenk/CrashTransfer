@@ -3,3 +3,11 @@
 .hero{padding-bottom:34px}.viewer-toolbar{margin-bottom:18px}.comparison-labels{margin-top:4px}
 
 .authors a{text-decoration:none;color:var(--blue)}.authors a:hover{text-decoration:underline;text-underline-offset:3px}
+
+.method-explainer h3{font-size:22px;line-height:1.35;margin:32px 0 12px;color:#293a4c;font-weight:600}
+.method-figure{margin:30px 0 38px;background:#fff}
+.method-figure>a{display:block;border-radius:4px;outline-offset:6px}
+.method-figure img{display:block;width:100%;height:auto;background:#fff}
+.method-figure figcaption{max-width:900px;margin:15px auto 0;color:var(--muted);font-size:14px;line-height:1.65}
+.method-explainer .method-source{font-size:15px;margin-top:25px}
+@media(max-width:760px){.method-explainer h3{font-size:20px;margin-top:28px}.method-figure{margin:24px 0 30px}.method-figure figcaption{font-size:13px}}

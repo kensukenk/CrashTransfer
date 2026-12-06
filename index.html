@@ -8,7 +8,7 @@
 <link rel="stylesheet" href="style.css"><script src="script.js" defer></script>
 </head>
 <body>
-<header class="site-header"><a class="wordmark" href="#top">CrashTransfer</a><nav aria-label="Main navigation"><a href="#qualitative">Qualitative results</a><a href="#conditioning">Reference control</a><a href="#simulation">Simulation</a><a href="https://arxiv.org/abs/2612.03058">Paper</a></nav></header>
+<header class="site-header"><a class="wordmark" href="#top">CrashTransfer</a><nav aria-label="Main navigation"><a href="#qualitative">Qualitative results</a><a href="#conditioning">Reference control</a><a href="#simulation">Simulation</a><a href="#how-it-works">How it works</a><a href="https://arxiv.org/abs/2612.03058">Paper</a></nav></header>
 <main id="top">
 <section class="hero">
 <h1>CrashTransfer</h1>
@@ -45,6 +45,38 @@
 <p class="section-description">Closed-loop rollouts with identical, log-replayed non-ego trajectories.</p>
 <div class="main-viewer"><video controls playsinline loop preload="none" poster="posters/three_policy_comparison.jpg" aria-label="Three-policy comparison"><source src="videos/three_policy_comparison.mp4" type="video/mp4"><a href="videos/three_policy_comparison.mp4">Download this video</a></video></div>
 <details class="more-videos"><summary>Source videos and individual rollouts <span>5 videos</span></summary><div class="supporting-grid"><figure><video controls playsinline loop preload="none" poster="posters/nominal_fleet_recording.jpg" aria-label="Nominal fleet recording"><source src="videos/nominal_fleet_recording.mp4" type="video/mp4"><a href="videos/nominal_fleet_recording.mp4">Download this video</a></video><figcaption><h3>Original fleet recording</h3></figcaption></figure><figure><video controls playsinline loop preload="none" poster="posters/generated_unsafe_world_model.jpg" aria-label="Generated unsafe world-model video"><source src="videos/generated_unsafe_world_model.mp4" type="video/mp4"><a href="videos/generated_unsafe_world_model.mp4">Download this video</a></video><figcaption><h3>Generated unsafe future</h3></figcaption></figure><figure><video controls playsinline loop preload="none" poster="posters/a2_edge_labeled.jpg" aria-label="A2 Edge rollout"><source src="videos/a2_edge_labeled.mp4" type="video/mp4"><a href="videos/a2_edge_labeled.mp4">Download this video</a></video><figcaption><h3>Alpamayo 2 Edge</h3></figcaption></figure><figure><video controls playsinline loop preload="none" poster="posters/qwen_rl_labeled.jpg" aria-label="Qwen RL rollout"><source src="videos/qwen_rl_labeled.mp4" type="video/mp4"><a href="videos/qwen_rl_labeled.mp4">Download this video</a></video><figcaption><h3>Qwen-Drive RL</h3></figcaption></figure><figure><video controls playsinline loop preload="none" poster="posters/alpamayo1_5_labeled.jpg" aria-label="Alpamayo 1.5 rollout"><source src="videos/alpamayo1_5_labeled.mp4" type="video/mp4"><a href="videos/alpamayo1_5_labeled.mp4">Download this video</a></video><figcaption><h3>Alpamayo 1.5</h3></figcaption></figure></div></details>
+</section>
+<section id="how-it-works" class="section prose-section method-explainer" aria-labelledby="method-title">
+<div class="prose-column">
+<h2 id="method-title">How Does CrashTransfer Work?</h2>
+<p>Dashcam videos capture the rare interactions we want autonomous vehicles to handle, but they usually lack the camera calibration and actor trajectories needed for simulation. CrashTransfer brings those interactions into fleet driving scenes that already have calibrated cameras and simulation assets. It first generates an unsafe future with a video world model, then reconstructs that future as a replayable driving scenario.</p>
+
+<h3>1. Learn which crash videos depict similar interactions</h3>
+<p>A reference video should specify an interaction, such as a cut-in or rear-end conflict, even when its road layout, lighting, and viewpoint differ from the target scene. We encode dashcam clips with a vision-language model and refine their representations using interaction labels and human similarity judgments. This produces a semantic embedding space in which videos with similar interactions are close together.</p>
+<p>These embeddings pair distinct videos that depict similar events: for each target crash video, we sample a reference from its five nearest neighbors. The model learns to use an interaction from one video to guide generation in another.</p>
+
+<h3>2. Transfer the interaction into a fleet scene</h3>
+<p>We add trainable reference-conditioning modules and residual adapters to a frozen Cosmos3-Nano driving world model. Training combines two sources: dashcam crash videos teach the model to follow the reference interaction, while action-annotated fleet videos help retain ego-action conditioning and visual quality. The crash videos do not require ego-action annotations.</p>
+<p>At inference, the observation history establishes the scene, an optional driving command specifies the ego vehicle’s motion, and the reference video specifies the interaction to generate. From 1.6 seconds of front-camera history, the model generates a 6.4-second counterfactual future. Changing the reference can produce different unsafe interactions in the same initial scene.</p>
+</div>
+<figure class="method-figure">
+<a href="figures/reference-training.png" target="_blank" rel="noopener noreferrer" aria-label="Open the reference retrieval and world-model training figure at full resolution"><img src="figures/reference-training.png" width="4358" height="1379" loading="lazy" alt="Semantically similar crash videos are retrieved to form training pairs. A reference embedding conditions trainable modules added to a frozen video world model."></a>
+<figcaption><strong>Learning to follow a reference.</strong> Similar interactions form reference–target training pairs; the reference embedding conditions the world model through trainable adaptation modules. Figure 2 from the <a href="https://arxiv.org/html/2612.03058v1#S3.F2">paper</a>. Select the figure to view it at full resolution.</figcaption>
+</figure>
+<div class="prose-column">
+<h3>3. Recover trajectories with an edit–render–compare loop</h3>
+<p>The generated video shows the desired interaction, but simulation requires vehicles’ positions and headings over time. Starting from the original fleet log, we use its camera calibration, actor dimensions, and map geometry to give the reconstruction metric scale. Vehicle masks and projected 3D boxes help estimate the interacting vehicle’s pose, while an inverse dynamics model provides an initial estimate of ego motion.</p>
+<p>A vision-language-model agent then refines the reconstruction. It proposes trajectory edits, smooths them with trajectory optimization, and inspects projected boxes and bird’s-eye-view previews. Promising candidates are rendered in AlpaSim and compared with the generated video at matching timestamps. The agent adjusts discrepancies in spacing, heading, and maneuver timing, retaining the best reconstruction across iterations.</p>
+</div>
+<figure class="method-figure">
+<a href="figures/agent-reconstruction.png" target="_blank" rel="noopener noreferrer" aria-label="Open the agentic trajectory reconstruction figure at full resolution"><img src="figures/agent-reconstruction.png" width="4537" height="710" loading="lazy" alt="A generated unsafe video and calibrated fleet metadata initialize trajectories. A VLM agent edits and smooths the trajectories, compares an AlpaSim render with the target video, and refines the driving log."></a>
+<figcaption><strong>From generated video to driving log.</strong> The reconstruction agent edits trajectories and compares simulator renderings with the target video to recover the unsafe interaction. Figure 3 from the <a href="https://arxiv.org/html/2612.03058v1#S3.F3">paper</a>.</figcaption>
+</figure>
+<div class="prose-column">
+<h3>4. Evaluate policies against the same surrounding traffic</h3>
+<p>The reconstructed log becomes a reusable scenario. During evaluation, surrounding agents replay their recovered trajectories while the policy controls the ego vehicle in closed loop. AlpaSim renders camera observations from the ego vehicle’s evolving pose using the fleet scene’s Gaussian-splat representation, so each policy sees the consequences of its own actions.</p>
+<p>This separates scenario generation from evaluation: multiple policies can face the same surrounding-agent behavior without running the world model again. The surrounding agents follow fixed trajectories and do not react to the evaluated policy; the ego vehicle’s response and camera observations evolve in closed loop.</p>
+</div>
 </section>
 <section class="section citation"><div class="section-heading"><h2>Citation</h2><button class="small-button" id="copy-citation" type="button">Copy BibTeX</button></div><pre><code id="bibtex">@misc{nakamura2026crashtransfer,
   title = {CrashTransfer: Evaluating Autonomous Vehicle Safety
